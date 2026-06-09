@@ -1,0 +1,31 @@
+1. Data Collection
+
+Data collection is the first step in the machine learning workflow. In this step, relevant data is gathered from different sources. For this assignment, the student performance dataset was created manually. The dataset contains study hours, attendance, assignments, and marks. Good quality data helps build a better model.
+
+2. Data Cleaning
+
+Data cleaning is the process of removing errors and handling missing values. Clean data improves model accuracy and reliability. In this dataset, there are no missing values or duplicate records. Therefore, no additional cleaning was required before training the model.
+
+3. Feature Selection
+
+Feature selection means choosing the input variables that help predict the output. In this assignment, Study_Hours, Attendance, and Assignments were selected as features. These factors directly influence student performance. The target variable is Marks.
+
+4. Train-Test Split
+
+The dataset is divided into training and testing sets. The training data is used to teach the model, while the testing data is used to evaluate its performance. In this assignment, 80% of the data is used for training and 20% is used for testing.
+
+5. Model Training
+
+Model training is the process of teaching the machine learning algorithm using training data. Linear Regression was used in this assignment. The model learns the relationship between features and marks to make future predictions.
+
+6. Testing
+
+After training, the model is tested using unseen data. Testing helps determine whether the model can make accurate predictions. The testing data is not used during training, making the evaluation more reliable.
+
+7. Evaluation
+
+Evaluation measures the performance of the model. Metrics such as Mean Absolute Error (MAE) and R² Score are used. A low MAE and a high R² Score indicate good model performance.
+
+8. Prediction
+
+Prediction is the final step of the workflow. After training and evaluation, the model can predict marks for new students based on study hours, attendance, and assignments. These predictions help estimate future performance.
